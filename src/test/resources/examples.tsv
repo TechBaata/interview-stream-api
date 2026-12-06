@@ -1,0 +1,99 @@
+com.techbaata.streams.numbers.Q001EvenNumbers	[10, 20, 30, 10, 40, 50, 20, 60]
+com.techbaata.streams.numbers.Q002DuplicateNumbers	[10, 20]
+com.techbaata.streams.numbers.Q003DistinctNumbers	[10, 20, 30, 40, 50, 60]
+com.techbaata.streams.numbers.Q004NumberFrequency	{10=2, 20=2, 30=1, 40=1, 50=1, 60=1}
+com.techbaata.streams.numbers.Q005NumberExtrema	min=10, max=60
+com.techbaata.streams.numbers.Q006SecondHighest	Optional[50]
+com.techbaata.streams.numbers.Q007ThirdSmallest	Optional[30]
+com.techbaata.streams.numbers.Q008TopThreeNumbers	[60, 50, 40]
+com.techbaata.streams.numbers.Q009NumberSum	240
+com.techbaata.streams.numbers.Q010NumberAverage	OptionalDouble[30.0]
+com.techbaata.streams.numbers.Q011AboveAverageNumbers	[40, 50, 60]
+com.techbaata.streams.numbers.Q012EvenOddPartition	{false=[], true=[10, 20, 30, 10, 40, 50, 20, 60]}
+com.techbaata.streams.numbers.Q013StartsWithOne	[10, 10]
+com.techbaata.streams.numbers.Q014ListIntersection	[3, 4]
+com.techbaata.streams.numbers.Q015DistinctUnion	[1, 2, 3, 4, 5, 6]
+com.techbaata.streams.numbers.Q016ListDifference	[1, 2]
+com.techbaata.streams.numbers.Q017NumberStatistics	count=8, sum=240, min=10, max=60, average=30.0
+com.techbaata.streams.strings.Q018CharacterFrequency	{s=3, w=1, i=1}
+com.techbaata.streams.strings.Q019FirstNonRepeating	Optional[w]
+com.techbaata.streams.strings.Q020FirstRepeated	Optional[s]
+com.techbaata.streams.strings.Q021DuplicateCharacters	[s]
+com.techbaata.streams.strings.Q022DistinctCharacters	swi
+com.techbaata.streams.strings.Q023UppercaseAndSort	[AZURE, JAVA, JAVA, KAFKA, SPRING]
+com.techbaata.streams.strings.Q024LongestString	Optional[Spring]
+com.techbaata.streams.strings.Q025GroupByLength	{4=[Java, Java], 5=[Kafka, Azure], 6=[Spring]}
+com.techbaata.streams.strings.Q026GroupByInitial	{J=[Java, Java], S=[Spring], K=[Kafka], A=[Azure]}
+com.techbaata.streams.strings.Q027JoinStrings	Java, Spring, Kafka, Azure
+com.techbaata.streams.strings.Q028WordFrequency	{java=2, is=2, good=1, and=1, powerful=1}
+com.techbaata.streams.strings.Q029Palindrome	true
+com.techbaata.streams.strings.Q030Anagram	true
+com.techbaata.streams.strings.Q031VowelCount	5
+com.techbaata.streams.strings.Q032ReverseWords	avaJ gnirpS tooB
+com.techbaata.streams.employees.Q033SalaryOver80000	[Imran, Arjun, Kiran]
+com.techbaata.streams.employees.Q034EmployeeNames	[Imran, Rahul, Priya, Neha, Arjun, Kiran]
+com.techbaata.streams.employees.Q035SalaryDescending	[Arjun, Imran, Kiran, Rahul, Neha, Priya]
+com.techbaata.streams.employees.Q036DepartmentThenSalary	[Arjun, Neha, Priya, Imran, Kiran, Rahul]
+com.techbaata.streams.employees.Q037HighestPaid	Optional[Arjun]
+com.techbaata.streams.employees.Q038SecondDistinctSalary	Optional[90000]
+com.techbaata.streams.employees.Q039EmployeesWithSecondSalary	[Imran, Kiran]
+com.techbaata.streams.employees.Q040EmployeesByDepartment	{IT=[Imran, Rahul, Kiran], HR=[Priya, Neha], Finance=[Arjun]}
+com.techbaata.streams.employees.Q041DepartmentCounts	{IT=3, HR=2, Finance=1}
+com.techbaata.streams.employees.Q042AverageSalaryByDepartment	{IT=86666.66666666667, HR=65000.0, Finance=95000.0}
+com.techbaata.streams.employees.Q043HighestDepartmentAverage	Optional[Finance]
+com.techbaata.streams.employees.Q044DepartmentPayroll	{IT=260000, HR=130000, Finance=95000}
+com.techbaata.streams.employees.Q045HighestPaidByDepartment	{IT=Optional[Imran], HR=Optional[Neha], Finance=Optional[Arjun]}
+com.techbaata.streams.employees.Q046NamesByDepartment	{IT=[Imran, Rahul, Kiran], HR=[Priya, Neha], Finance=[Arjun]}
+com.techbaata.streams.employees.Q047AboveAverageSalary	[Imran, Arjun, Kiran]
+com.techbaata.streams.employees.Q048LargestDepartment	Optional[IT]
+com.techbaata.streams.employees.Q049SalaryPartition	{false=[Priya, Neha], true=[Imran, Rahul, Arjun, Kiran]}
+com.techbaata.streams.employees.Q050TopTwoByDepartment	{IT=[Imran, Kiran], HR=[Neha, Priya], Finance=[Arjun]}
+com.techbaata.streams.employees.Q051EmployeesWithSameSalary	{90000=[Imran, Kiran]}
+com.techbaata.streams.employees.Q052DepartmentAndAge	{IT={28=[Rahul], 30=[Imran], 32=[Kiran]}, HR={29=[Priya], 31=[Neha]}, Finance={35=[Arjun]}}
+com.techbaata.streams.employees.Q053DistinctDepartments	[IT, HR, Finance]
+com.techbaata.streams.employees.Q054DepartmentSalaryStatistics	IT: 3/260000/80000/90000/86666.66666666667; HR: 2/130000/60000/70000/65000.0; Finance: 1/95000/95000/95000/95000.0
+com.techbaata.streams.collectors.Q055ExactlyOnce	[30, 40, 50, 60]
+com.techbaata.streams.collectors.Q056MostFrequent	Optional[10]
+com.techbaata.streams.collectors.Q057SortByFrequency	[10, 20, 30, 40, 50, 60]
+com.techbaata.streams.collectors.Q058AnagramGroups	{aet=[eat, tea, ate], ant=[tan, nat], abt=[bat]}
+com.techbaata.streams.collectors.Q059ParityCounts	{false=0, true=8}
+com.techbaata.streams.collectors.Q060UnmodifiableList	[10, 20, 30, 10, 40, 50, 20, 60]
+com.techbaata.streams.maps.Q061EmployeeIdToName	{1=Imran, 2=Rahul, 3=Priya, 4=Neha, 5=Arjun, 6=Kiran}
+com.techbaata.streams.maps.Q062EmployeeIdToObject	{1=Imran, 2=Rahul, 3=Priya, 4=Neha, 5=Arjun, 6=Kiran}
+com.techbaata.streams.maps.Q063MergeDuplicateKeys	{IT=Imran, HR=Neha, Finance=Arjun}
+com.techbaata.streams.maps.Q064SortMapByValues	{Spring=95, Java=90, Kafka=70}
+com.techbaata.streams.maps.Q065FilterMap	{Java=90, Spring=95}
+com.techbaata.streams.maps.Q066SumMapValues	{Java=40, Kafka=20, Spring=40}
+com.techbaata.streams.flatmap.Q067FlattenLists	[1, 2, 3, 4, 5, 6]
+com.techbaata.streams.flatmap.Q068UniqueOrderProducts	[Keyboard, Mouse, Monitor]
+com.techbaata.streams.flatmap.Q069TotalQuantityByProduct	{K=3, M=1, S=3}
+com.techbaata.streams.realworld.Q070EmployeeDtos	[1:Imran/IT, 2:Rahul/IT, 3:Priya/HR, 4:Neha/HR, 5:Arjun/Finance, 6:Kiran/IT]
+com.techbaata.streams.realworld.Q071RemoveNulls	[Java, Kafka]
+com.techbaata.streams.realworld.Q072SuccessfulTransactionsByCustomer	{A=2, B=1}
+com.techbaata.streams.realworld.Q073SuccessfulTransactionTotal	35.50
+com.techbaata.streams.realworld.Q074LatestTransactionByCustomer	{A=Optional[T3], B=Optional[T4]}
+com.techbaata.streams.realworld.Q075StreamPagination	[Priya, Neha]
+com.techbaata.streams.advanced.Q076NaturalNumbers	[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+com.techbaata.streams.advanced.Q077Primes	[2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]
+com.techbaata.streams.advanced.Q078MissingNumber	3
+com.techbaata.streams.advanced.Q079Fibonacci	[0, 1, 1, 2, 3, 5, 8, 13, 21, 34]
+com.techbaata.streams.advanced.Q080ProductReduction	24
+com.techbaata.streams.advanced.Q081Factorial	120
+com.techbaata.streams.advanced.Q082EmployeePredicates	any=true, all=true, none=true
+com.techbaata.streams.advanced.Q083EvenSquares	9600
+com.techbaata.streams.advanced.Q084BoxPrimitiveArray	[10, 20, 30]
+com.techbaata.streams.optional.Q085OptionalEmployeeLookup	Imran
+com.techbaata.streams.parallel.Q086ParallelWordCounts	{java=3, kafka=2, spring=1}
+com.techbaata.streams.parallel.Q087ParallelLengthReduction	15
+com.techbaata.streams.parallel.Q088ParallelEncounterOrder	[1, 4, 9, 16]
+com.techbaata.streams.optional.Q089FlattenOptionals	[Java, Kafka]
+com.techbaata.streams.advanced.Q090SlidingWindows	[[1, 2, 3], [2, 3, 4], [3, 4, 5]]
+com.techbaata.streams.advanced.Q091CustomMeanCollector	OptionalDouble[6.0]
+com.techbaata.streams.advanced.Q092Median	OptionalDouble[5.5]
+com.techbaata.streams.advanced.Q093IndexedJoin	[Imran=Engineering, Rahul=Engineering, Priya=People, Neha=People, Arjun=Unmapped, Kiran=Engineering]
+com.techbaata.streams.advanced.Q094SpliteratorSplit	[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+com.techbaata.streams.advanced.Q095DownstreamFiltering	{IT=2, HR=0, Finance=1}
+com.techbaata.streams.advanced.Q096TopKWithHeap	[60, 50, 40]
+com.techbaata.streams.advanced.Q097SharedAggregation	sum=240, count=8
+com.techbaata.streams.advanced.Q098LazySearch	Optional[4], visits=3
+com.techbaata.streams.advanced.Q099FileLineStream	[Java, Kafka]
